@@ -1,11 +1,11 @@
-:root{
+:root {
     --background-color: #00090E;
     --text-color: #E1E1E1;
     --primary-color: #81FE88;
     --secondary-color: #888888;
     --tag-color: #171D1F;
-    --font-family: 'Prompt', sans-serif;
-    --item-background: #171D1F;
+    --font-family: "Prompt", sans-serif;
+    --itens-background: #171D1F;
 }
 
 * {
@@ -15,21 +15,21 @@
 }
 
 body {
-   background-color: var(--background-color);
-   color: var(--text-color);
-   font-family: var(--font-family); 
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--font-family);
 
-   display: flex;
-   justify-content: center;
-   align-items: start;
+    display: flex;
+    justify-content: center;
+    align-items: start;
 
-   height: 100vh;
-   gap: 27px;
-   padding: 56px 0; 
+    height: 100vh;
+    gap: 27px;
+    padding: 56px 0;
 }
 
 aside {
-    background-color: var(--item-background);
+    background-color: var(--itens-background);
     border-radius: 10px;
     height: 100%;
     padding: 40px 16px;
@@ -66,7 +66,7 @@ aside {
 }
 
 main {
-    background-color: var(--item-background);
+    background-color: var(--itens-background);
     border-radius: 10px;
     padding: 32px;
     display: flex;
@@ -82,7 +82,7 @@ h2 {
 form {
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    gap: 24px
 }
 
 form div label {
@@ -92,7 +92,7 @@ form div label {
     margin-bottom: 8px;
 }
 
-form div input, 
+form div input,
 textarea {
     width: 100%;
     padding: 8px 16px;
@@ -107,7 +107,7 @@ form div input {
     height: 39px;
 }
 
-textarea {
+texarea {
     height: 161px;
 }
 
@@ -117,8 +117,9 @@ textarea {
     color: var(--background-color);
     gap: 10px;
     padding: 4px 8px;
-    border-radius: 4px;   
+    border-radius: 4px;
 }
+
 
 .lista-tags {
     display: flex;
@@ -132,7 +133,7 @@ textarea {
 
 .container-botoes button {
     width: 50%;
-    padding: 12px 32px;
+    padding: 12px 32px 12px 12px;
     text-align: center;
     border-radius: 8px;
     font-family: var(--font-family);
@@ -159,4 +160,78 @@ textarea {
     top: 50%;
     transform: translateY(-50%);
     margin-left: 8px;
+}
+
+.botao-publicar {
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    border: none;
+    position: relative;
+}
+
+.botao-publicar::after {
+    content: "";
+    background-image: url("../img/arrow_forward2.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 15px;
+    height: 15px;
+    display: inline-block;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    margin-left: 8px;
+}
+
+.container-descricao {
+    width: 422px;
+}
+
+.main-imagem {
+    border-radius: 8px;
+    height: 100%;
+    object-fit: cover;
+}
+
+.container-imagem {
+    height: 368px;
+    padding: 24px 16px;
+    background-color: var(--secondary-color);
+    border-radius: 8px;
+}
+
+.container-upload-imagem button {
+    margin: 16px 0 8px 0;
+    background-color: var(--itens-background);
+    border: 1px solid var(--secondary-color);
+    border-radius: 8px;
+    color: var(--secondary-color);
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 18px;
+    position: relative;
+}
+
+.container-upload-imagem button::after {
+    content: "";
+    background-image: url("./img/upload.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    margin-left: 8px
+}
+
+.container-imagem-nome {
+    display: flex;
+    gap: 8px;
+    color: var(--secondary-color);
+    font-size: 15px;
 }
